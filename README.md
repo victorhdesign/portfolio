@@ -42,7 +42,7 @@ Observação: o site usa caminhos relativos, então funciona dentro de `/portfol
 - Textos do Sobre, imagens em alta resolução e a imagem "Múmia (placeholder)" da galeria
 - Links "Ver case" e as linhas da lista levam para `#projetos` até existirem as páginas de case
 - Currículo: aponta para arquivos no Google Drive; trocar por PDFs dentro de `assets/`
-- As fontes (Schibsted Grotesk e Space Grotesk) vêm do Google Fonts; para o PageSpeed, vale hospedar as fontes no próprio site
+- As fontes (Schibsted Grotesk e Schibsted Grotesk) vêm do Google Fonts; para o PageSpeed, vale hospedar as fontes no próprio site
 
 ## Testar no seu computador
 
