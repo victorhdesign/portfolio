@@ -61,7 +61,7 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 @media (prefers-reduced-motion: reduce){.mq-ctl{display:none !important}.mq-pause{transition:none}.mq-pause:hover{transform:none}.lb,.lb-x{transition:none}.lb-x:hover{transform:none}.lang-a{transition:none}.lang-a:hover{transform:none}.fab,.fab-i,.f-pic,.f-arr{transition:none}.fab:hover,.frow:hover .f-pic,.frow:hover .f-arr,.fab:hover .fab-i{transform:none}.hero-photo,.hero-photo img,.hero-avail,.hero-avail .arr,.stat,.wk{transition:none}.hero-avail:hover,.hero-avail:hover .arr{transform:none}.hero-photo:hover,.hero-photo:hover img,.hero-h1:hover,.hero-h1:hover .hero-dot,.hero-role:hover,.hero-desc:hover,.hero-loc:hover,.hero-avail:hover,.stat:hover,.wk:hover{transform:none}}
 @media (min-width:761px){
 .first-screen .hero{position:relative;justify-content:flex-start;gap:clamp(48px,10vh,120px) !important}
-.hero-photo{position:absolute !important;top:44px;right:64px;margin:0 !important;width:clamp(120px,10vw,170px) !important;height:clamp(120px,10vw,170px) !important}
+.hero-photo{position:absolute !important;top:calc(48px + min(5.4vw,85px) - clamp(60px,5vw,85px)) !important;right:64px;margin:0 !important;width:clamp(120px,10vw,170px) !important;height:clamp(120px,10vw,170px) !important}
 .hero-row{flex-direction:column !important;flex-wrap:nowrap !important;gap:16px !important;padding-top:28px !important}
 .hero-meta{display:contents !important}
 .hero-role{order:1;white-space:nowrap}
