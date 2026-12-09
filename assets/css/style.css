@@ -104,7 +104,7 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 .hero-left{display:flex !important;align-items:flex-start !important;justify-content:space-between !important;gap:16px !important;width:100% !important}
 .hero-meta{order:1 !important;flex:1 1 0 !important;min-width:0 !important;font-size:14px !important}
 .hero-photo{width:100px !important;height:100px !important;order:2 !important;flex:0 0 auto !important}
-.hero-stats{grid-template-columns:repeat(2,1fr) !important;order:5;margin-top:4px !important}
+.hero-stats{grid-template-columns:1fr !important;max-width:none !important;order:5;margin-top:4px !important}
 .hero-extra{order:6;margin-top:8px}
 .sec-proj{padding:56px 20px 24px !important;gap:24px !important}
 .fab{right:16px;bottom:16px;min-height:48px;padding:0 20px;font-size:15px}
