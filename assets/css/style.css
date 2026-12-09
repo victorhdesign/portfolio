@@ -22,6 +22,8 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 .wa-i{display:inline-block;transition:transform .25s ease}
 .wa-btn-d:hover{transform:translateY(-2px);background:#FF7A2F;border-color:#FF7A2F;text-decoration:none}
 .wa-btn-d:hover .wa-i{transform:translate(2px,-2px)}
+.c-lab{display:inline-flex;align-items:center;gap:16px}
+.c-ic{width:24px;height:24px;flex:none;color:#BDBAB0}
 .brand-short{display:none}
 .nav-a{display:inline-flex;align-items:center;min-height:44px}
 .nav-a:hover{text-decoration:none}
@@ -132,6 +134,8 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 .sec-contato{padding:56px 20px 28px !important;gap:32px !important}
 .contact-h{font-size:10vw !important}
 .c-row{font-size:18px !important;min-height:56px !important}
+.c-lab{gap:12px}
+.c-ic{width:22px;height:22px}
 }
 @media (prefers-reduced-motion: reduce){.wa-btn-d,.wa-i,.tile-img img,.tile-arr{transition:none}.wa-btn-d:hover,.wa-btn-d:hover .wa-i,.tile:hover .tile-img img,.tile:hover .tile-arr{transform:none}.row,.row .arrow,.row .thumb,.tile{transition:none}.row:hover .arrow,.tile:hover{transform:none}.track{animation:none;padding:8px 20px 16px}.marquee{overflow-x:auto}.dup{display:none}}
 @media (max-width:760px){
