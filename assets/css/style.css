@@ -189,3 +189,15 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 .cs-next strong{font-family:'Space Grotesk',sans-serif;font-size:clamp(32px,6vw,56px);letter-spacing:-0.04em;color:#121212}
 .cs-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px 64px;background:#121212;color:#BDBAB0;font-size:14px}
 @media (max-width:760px){.cs-fab{top:64px;left:12px;padding:0 14px;font-size:14px}.cs-pair{gap:12px}.cs-grid,.cs-g3{grid-template-columns:1fr}.cs-h{padding:8px 20px}.cs-main{padding:32px 20px 64px}.cs-s{grid-template-columns:1fr;gap:12px;margin-top:40px}.cs-m{gap:12px}.cs-m dt{flex-basis:92px}.cs-lead{font-size:18px}.cs-foot{padding:24px 20px}}
+
+/* HERO-EXTRA-MOBILE: servicos em 2 colunas no celular; botao de voltar some no celular */
+@media (max-width:760px){
+.cs-fab{display:none !important}
+.hero-extra{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;width:100%;align-self:stretch;grid-column:1 / -1;grid-row:auto}
+.hero-extra .wk{flex-direction:column;gap:6px !important;align-items:flex-start !important;padding:14px 0 !important}
+.hero-extra .wk:first-child{padding-top:14px !important}
+.hero-extra .wk-n{width:auto !important}
+.hero-extra .wk>div>div:first-child{font-size:19px !important}
+.hero-extra .wk>div>div:last-child{font-size:13px !important}
+.hero-extra .wk:hover{transform:none}
+}
