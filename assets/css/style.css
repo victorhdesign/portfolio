@@ -202,12 +202,13 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 .hero-extra .wk:hover{transform:none}
 }
 
-/* GODS: poster + mockup, tamanhos variados */
+/* GODS: ambientada em destaque; poster original com a mesma altura */
 .cs-gods{gap:72px}
-.cs-god{display:grid;grid-template-columns:var(--c);gap:12px 20px;align-items:var(--al)}
+.cs-god{display:grid;grid-template-columns:2.25fr 1fr;gap:12px 20px;align-items:start}
+.cs-god.rev{grid-template-columns:1fr 2.25fr}
 .cs-god-h{grid-column:1 / -1;margin:0;display:flex;align-items:baseline;gap:14px;padding-bottom:10px;border-bottom:1px solid #121212;font-family:'Space Grotesk',sans-serif;font-size:26px;font-weight:700;letter-spacing:-0.03em}
 .cs-god-h span{font:400 13px Inter,sans-serif;color:#55534C;letter-spacing:0}
-.cs-god-h em{margin-left:auto;font:400 14px Inter,sans-serif;color:#55534C;letter-spacing:0;font-style:normal;text-transform:uppercase;letter-spacing:.08em}
+.cs-god-h em{margin-left:auto;font:400 14px Inter,sans-serif;color:#55534C;font-style:normal;text-transform:uppercase;letter-spacing:.08em}
 .cs-god .cs-f img{display:block;width:100%;height:auto}
-.cs-god.rev .cs-gp{order:2}
-@media (max-width:760px){.cs-gods{gap:48px}.cs-god,.cs-god.rev{grid-template-columns:1fr}.cs-god.rev .cs-gp{order:0}.cs-god-h{font-size:22px}}
+.cs-god .cs-gp{order:2}.cs-god.rev .cs-gp{order:0}
+@media (max-width:760px){.cs-gods{gap:48px}.cs-god,.cs-god.rev{grid-template-columns:1fr}.cs-god .cs-gp,.cs-god.rev .cs-gp{order:2;width:72%}.cs-god-h{font-size:22px}}
