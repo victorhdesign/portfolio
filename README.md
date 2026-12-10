@@ -11,6 +11,29 @@ Site estático em HTML, CSS e JavaScript puros. Não precisa de instalação nem
 - `assets/img/`: imagens em WebP, em dois tamanhos cada
 - `404.html`, `favicon.svg`, `.nojekyll`
 
+## Google Analytics (obrigatório em toda página nova)
+
+Toda página nova do site (home, cases, 404, versões PT e EN) e todo novo projeto inserido no portfólio deve ter a tag do Google Analytics, para ter tracking. Fluxo GA4: `G-G20MXMBR3N`.
+
+Cole logo após o `<head>`, uma única vez por página:
+
+```html
+<script async src="https://www.googletagmanager.com/gtm.js?id=G-G20MXMBR3N"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+```
+
+Antes de publicar, liste as páginas que ficaram sem a tag (o resultado deve ser vazio):
+
+```
+grep -L "G-G20MXMBR3N" $(find . -name "*.html")
+```
+
+Para conferir se está chegando dado: GA4 > Relatórios > Tempo real, com o site aberto em outra aba.
+
 ## Como publicar no GitHub Pages
 
 1. Crie um repositório público no GitHub (por exemplo, `portfolio`).
