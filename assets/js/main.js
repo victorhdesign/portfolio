@@ -12,13 +12,17 @@ class Component {
     const lb = document.querySelector('[data-lb]');
     const gal = document.querySelector('[data-marquee]');
     if (!lb || !gal) return;
-    const img = lb.querySelector('img'), x = lb.querySelector('.lb-x');
+    const img = lb.querySelector('img'), x = lb.querySelector('.lb-x'), cta = lb.querySelector('.lb-cta');
     let last = null, t = 0;
     const html = document.documentElement;
     const open = (b) => {
       last = b;
       img.src = b.getAttribute('data-src') || '';
       img.alt = b.getAttribute('data-alt') || '';
+      if (cta) {
+        const h = b.getAttribute('data-href');
+        if (h) { cta.href = h; cta.setAttribute('aria-label', cta.textContent.replace(/[→\s]+$/, '') + ': ' + (b.getAttribute('aria-label') || '').replace(/^[^:]*:\s*/, '')); cta.hidden = false; } else { cta.hidden = true; cta.removeAttribute('href'); }
+      }
       lb.classList.add('open');
       html.style.overflow = 'hidden';
       requestAnimationFrame(() => lb.classList.add('show'));
@@ -38,6 +42,7 @@ class Component {
     });
     lb.addEventListener('click', close);
     x.addEventListener('click', (e) => { e.stopPropagation(); close(); });
+    if (cta) cta.addEventListener('click', (e) => e.stopPropagation());
     this._lbKey = (e) => { if (e.key === 'Escape') close(); };
     document.addEventListener('keydown', this._lbKey);
   }

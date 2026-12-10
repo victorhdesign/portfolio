@@ -212,3 +212,14 @@ a{color:#121212;text-decoration:none}a:hover{text-decoration:underline}
 .cs-god .cs-f img{display:block;width:100%;height:auto}
 .cs-god .cs-gp{order:2}.cs-god.rev .cs-gp{order:0}
 @media (max-width:760px){.cs-gods{gap:48px}.cs-god,.cs-god.rev{grid-template-columns:1fr}.cs-god .cs-gp,.cs-god.rev .cs-gp{order:2;width:72%}.cs-god-h{font-size:22px}}
+
+/* LB-CTA: botao para o projeto no visualizador da galeria */
+.lb{flex-direction:column;gap:20px}
+.lb.open{display:flex}
+.lb img{max-height:calc(100vh - 168px)}
+.lb-cta{box-sizing:border-box;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 26px;border-radius:999px;background:#D4401F;color:#F3F1EA;font:600 16px/1 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s ease,color .2s ease,transform .2s ease}
+.lb-cta[hidden]{display:none}
+.lb-cta:hover,.lb-cta:focus-visible{background:#F3F1EA;color:#121212}
+.lb-cta:focus-visible{outline:2px solid #F3F1EA;outline-offset:3px}
+@media (max-width:760px){.lb{padding:20px 16px;gap:16px}.lb img{max-height:calc(100vh - 150px)}.lb-cta{width:100%;max-width:360px;justify-content:center}}
+@media (prefers-reduced-motion: reduce){.lb-cta{transition:none}}
